@@ -1,0 +1,10 @@
+[project]
+name = "04-orchestrator-workers"
+version = "0.1.0"
+description = "AI Project Manager using the Orchestrator-Workers pattern"
+requires-python = ">=3.13"
+dependencies = [
+    "openai-agents>=0.27.0",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+]
